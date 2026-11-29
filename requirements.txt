@@ -1,0 +1,8 @@
+# Tested CPU reference stack on Python 3.12. Platform-specific Torch wheels may carry a local +cpu tag.
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.5.4
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+Pillow==13.0.0
